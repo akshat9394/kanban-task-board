@@ -31,9 +31,17 @@ Tasks can be moved between columns using drag and drop.
 - Vite
 - JavaScript
 - CSS
-- @hello-pangea/dnd (Drag and Drop)
-- Vercel (Deployment)
 
 ## Installation
 
 Clone the repository: git clone https://github.com/akshat9394/kanban-task-board.git
+## Screenshots
+
+### Empty Board
+![Empty Board](screenshots/Empty%20board.png)
+
+### Tasks Board
+![Tasks](screenshots/Tasks.png)
+
+### Dark Mode
+![Dark Mode](screenshots/dark%20mode.png)
