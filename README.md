@@ -1,16 +1,39 @@
-# React + Vite
+# Kanban Task Management Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A Kanban-style task management web application that allows users to create, organize, and track tasks across different workflow stages.
 
-Currently, two official plugins are available:
+## Live Demo
+https://kanban-task-board-rust-seven.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+- Create tasks with title and description
+- Drag and drop tasks between columns
+- Task editing and deletion
+- Priority labels (Low / Medium / High)
+- Dark and Light mode toggle
+- Local storage persistence
+- Responsive design for mobile and desktop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Kanban Workflow
 
-## Expanding the ESLint configuration
+The board contains three workflow columns:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **To Do** – tasks that need to be started
+- **In Progress** – tasks currently being worked on
+- **Done** – completed tasks
+
+Tasks can be moved between columns using drag and drop.
+
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+- @hello-pangea/dnd (Drag and Drop)
+- Vercel (Deployment)
+
+## Installation
+
+Clone the repository: git clone https://github.com/akshat9394/kanban-task-board.git
